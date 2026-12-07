@@ -1,0 +1,10 @@
+.env
+schedule_config.json
+__pycache__/
+*.py[cod]
+*$py.class
+data/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
