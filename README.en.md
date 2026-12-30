@@ -6,6 +6,7 @@
 [![aiogram 3.x](https://img.shields.io/badge/aiogram-3.x-26A5E4?logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
 [![Storage: SQLite](https://img.shields.io/badge/storage-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![Docker Ready](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 A minimalist Telegram bot for school lesson and bell schedules built with **Python 3.12+**, **aiogram 3.x**, **aiosqlite (SQLite)**, and **Docker**.
 
